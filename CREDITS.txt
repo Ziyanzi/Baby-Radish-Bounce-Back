@@ -1,0 +1,212 @@
+Radish Bounce Back — human-made art pack
+=======================================
+
+All images in this folder are crops, nearest-neighbour scales (2x),
+tiles and arrangements of existing pixels from Kenney's CC0 packs.
+No new pixels were drawn, generated, recoloured or painted.
+
+Packs
+-----
+1. Pixel Platformer (version 1.2, last update 7 October 2023)
+   Author:  Kenney (www.kenney.nl)
+   Licence: Creative Commons Zero, CC0
+            http://creativecommons.org/publicdomain/zero/1.0/
+   URL:     https://kenney.nl/assets/pixel-platformer
+   Also:    https://opengameart.org/content/pixel-platformer-0
+            https://kenney-assets.itch.io/pixel-platformer
+
+2. Pixel Platformer Farm Expansion (version 1.0, 5 October 2022)
+   Author:  Kenney (www.kenney.nl)
+   Licence: Creative Commons Zero, CC0
+            http://creativecommons.org/publicdomain/zero/1.0/
+   URL:     https://kenney.nl/assets/pixel-platformer-farm-expansion
+   Also:    https://opengameart.org/content/pixel-platformer-farm-expansion
+            https://kenney-assets.itch.io/pixel-platformer-farm-expansion
+
+The original License.txt from each pack is included alongside this file.
+
+Attribution (not required by CC0, but appreciated by Kenney):
+  Kenney, www.kenney.nl
+
+What each file is made from
+---------------------------
+platform_tile.png   Pixel Platformer Tiles/tile_0022.png (middle grass-top
+                    platform tile that tiles horizontally), scaled 2x nearest.
+                    36 x 36 px. Use as a GDevelop Tiled Sprite.
+
+player.png          Pixel Platformer Tiles/Characters/tile_0000.png
+                    (green round character, idle), scaled 2x nearest. 48 x 48 px.
+
+background.png      1280 x 720 px arrangement of Pixel Platformer background
+                    tiles, cropped from a 1296 x 720 (54 x 30 of 24 px tiles)
+                    canvas:
+                      rows 0-19:  Tiles/Backgrounds/tile_0000.png (light sky)
+                      row 20:     tile_0008.png–tile_0011.png repeating (clouds,
+                                  trees and hills)
+                      rows 21-29: tile_0016.png (lower sky, matches hill colour)
+                    No extra scaling; native 24 px tiles, right edge cropped
+                    by 16 px.
+
+coin.png            Pixel Platformer Tiles/tile_0151.png (gold coin),
+                    scaled 2x nearest. 36 x 36 px.
+
+spring.png          Pixel Platformer Tiles/tile_0107.png (bounce / spring pad),
+                    scaled 2x nearest. 36 x 36 px.
+
+plant_sunflower.png Pixel Platformer Farm Expansion Tiles/tile_0020.png,
+                    scaled 2x nearest. 36 x 36 px.
+
+plant_sprout.png    Farm Expansion Tiles/tile_0036.png, 2x nearest. 36 x 36 px.
+
+plant_tulips.png    Farm Expansion Tiles/tile_0057.png, 2x nearest. 36 x 36 px.
+
+plant_corn.png      Farm Expansion Tiles/tile_0059.png, 2x nearest. 36 x 36 px.
+
+preview.png         1280 x 720 mock composition of the files above only
+                    (background, platform strips, player, coins, spring, plants).
+
+Licence line from each pack's License.txt
+-----------------------------------------
+Pixel Platformer:
+  "License: (Creative Commons Zero, CC0)"
+  "http://creativecommons.org/publicdomain/zero/1.0/"
+
+Pixel Platformer Farm Expansion:
+  "License: (Creative Commons Zero, CC0)"
+  "http://creativecommons.org/publicdomain/zero/1.0/"
+enemy_crawler_1.png, enemy_crawler_2.png: Pixel Platformer Tiles/Characters/tile_0016.png, tile_0017.png (2x nearest), Kenney CC0
+
+3. Platformer Art Extended Enemies (more enemies and animations)
+   Author:  Kenney Vleugels (www.kenney.nl)
+   Licence: Creative Commons Zero, CC0
+            http://creativecommons.org/publicdomain/zero/1.0/
+   URL:     https://kenney.nl/assets/platformer-art-extended-enemies
+   Also:    https://opengameart.org/content/platformer-art-more-animations-and-enemies
+   Licence line from the pack's license.txt:
+     "License (CC0)"
+     "http://creativecommons.org/publicdomain/zero/1.0/"
+     "You may use these graphics in personal and commercial projects."
+     "Credit (Kenney or www.kenney.nl) would be nice but is not mandatory."
+   Attribution is not required.
+
+Added / updated files
+---------------------
+background_tree.png   1280 x 720 px vertically tileable treehouse background,
+                    arranged from existing Kenney tiles only (2x nearest for
+                    18 px tiles; background sky/cloud tiles kept at native
+                    24 px). Composition, built on a 1296 x 720 canvas and
+                    cropped 8 px from each side:
+                      - sky: Tiles/Backgrounds/tile_0000.png, tiled
+                      - cloud streaks: Backgrounds/tile_0008.png (horizontal
+                        bands; this tile tiles horizontally, not vertically)
+                      - giant trunk (6 tiles / 216 px wide at 2x) down the
+                        centre, built from Pixel Platformer Tiles/tile_0116.png
+                        and tile_0117.png (these two share identical top and
+                        bottom edges so the trunk tiles vertically). Each row
+                        is a left cap (cols 0-8), repeating inner wood
+                        (cols 6-11) and a right cap (cols 9-17)
+                      - branches: tile_0119.png and its horizontal flip
+                      - hanging leaves: tile_0098.png, tile_0099.png,
+                        tile_0096.png and horizontal flips (transparent
+                        foliage; solid green canopy blocks were not used)
+                      - treehouse: Farm Expansion tile_0006/0007/0008.png
+                        (crate walls), tile_0062.png (plank deck),
+                        Pixel Platformer tile_0130.png (door),
+                        tile_0071.png (ladder)
+                    No extra painting or recolouring.
+
+preview_tree.png    1280 x 720 mock of background_tree.png with wood/grass
+                    platforms, player, coins, spring, plants and the worm.
+
+platform_wood_tile.png
+                    Farm Expansion Tiles/tile_0062.png (middle wooden plank
+                    platform), scaled 2x nearest. 36 x 36 px. Left and right
+                    edges are identical, so it tiles horizontally. Use as a
+                    GDevelop Tiled Sprite for treehouse platforms.
+
+enemy_worm_1.png    Platformer Art Extended Enemies "Enemy sprites/worm.png",
+enemy_worm_2.png    and "Enemy sprites/worm_walk.png" (the second walk frame),
+                    each scaled 2x nearest. 126 x 46 px. Kenney CC0, 2014.
+                    Attribution not required.
+player_sprout.png: Farm Expansion Tiles/tile_0036.png, 3x nearest. enemy_worm_*_small.png: worm resized to 63x23. Kenney CC0.
+background_tree_birch.png / background_tree_dark.png: recoloured versions of background_tree.png (Kenney CC0).
+
+4. Pixel Adventure 2
+   Author:  Pixel Frog (pixelfrog-assets.itch.io / @PixelFrogStudio)
+   Licence: Creative Commons Zero, CC0 1.0 Universal
+            http://creativecommons.org/publicdomain/zero/1.0/
+   Official URL: https://pixelfrog-assets.itch.io/pixel-adventure-2
+   Itch asset licence tag: "Creative Commons Zero v1.0 Universal"
+   Itch content tag: "No generative AI was used"
+   Licence text quoted from the official itch.io page:
+     "These assets are released under a Creative Commons Zero (CC0) license.
+      You can distribute, remix, adapt, and build upon the material in any
+      medium or format, even for commercial purposes.
+      Attribution is not required."
+   Attribution is not required. Credit is still appreciated:
+     Pixel Frog, https://pixelfrog-assets.itch.io/pixel-adventure-2
+   Frame size is documented in the official filenames, e.g. "Idle 1 (30x38).png".
+   Animations are 20 FPS (50 ms) according to the pack page.
+   Source copy used: public CC0 redistribution of the official pack in
+     https://github.com/ChrisTutorials/ChrisTutorials-2D-Godot-Platformer
+     (path Art/Pixel Adventure 2/Enemies/Radish/). The official itch page
+     currently lists a $5 minimum, but the pack remains CC0.
+
+5. New Platformer Pack (version 1.0, creation date 01-05-2025)
+   Author:  Kenney (Kenney Vleugels, www.kenney.nl)
+   Licence: Creative Commons Zero, CC0
+            http://creativecommons.org/publicdomain/zero/1.0/
+   URL:     https://kenney.nl/assets/new-platformer-pack
+   Licence lines quoted from the pack's License.txt
+   (also copied to chars/License-kenney-new-platformer-pack.txt):
+     "License: (Creative Commons Zero, CC0)"
+     "http://creativecommons.org/publicdomain/zero/1.0/"
+     "You can use this content for personal, educational, and commercial purposes."
+     "Support by crediting 'Kenney' or 'www.kenney.nl' (this is not a requirement)"
+   Attribution is not required. Credit is still appreciated:
+     Kenney, www.kenney.nl
+
+Added / updated files in chars/
+--------------------------------
+All character frames are slices of the official sheets (or official individual
+PNGs), converted to RGBA with the original transparent background kept.
+Player frames are scaled 2× with nearest-neighbour. Worm and caterpillar
+frames are cropped from 64×64 padded canvases to 64×32; no extra scaling,
+recolouring or redrawing.
+
+PLAYER — Pixel Frog Pixel Adventure 2 "Radish" (cute plant with leaves and
+         eyes). Native frame size 30×38, exported at 2× = 60×76.
+  player_idle_01.png–player_idle_06.png
+      from Enemies/Radish/Idle 1 (30x38).png  (6 frames)
+  player_idle2_01.png–player_idle2_09.png
+      from Enemies/Radish/Idle 2 (30x38).png  (9 frames; a second idle)
+  player_run_01.png–player_run_12.png
+      from Enemies/Radish/Run (30x38).png     (12 frames)
+  player_hit_01.png–player_hit_05.png
+      from Enemies/Radish/Hit (30x38).png     (5 frames)
+  There is no official jump or fall sheet for Radish; use idle or a run
+  frame for mid-air if needed.
+
+WORM (weak enemy) — Kenney New Platformer Pack "worm_normal"
+  (blue pixel worm with an eye, walk cycle). Cropped 64×32.
+  worm_idle.png      Sprites/Enemies/Default/worm_normal_rest.png
+  worm_walk_1.png    worm_normal_move_a.png
+  worm_walk_2.png    worm_normal_move_b.png
+  Native width is 64 px (slightly over the 40–48 px target) because the
+  sprite already fills a 64 px canvas and a non-integer downscale would
+  smear the pixels.
+
+CATERPILLAR (tough enemy) — Kenney New Platformer Pack "worm_ring"
+  (orange segmented / ringed worm; no separate human-made CC0 pixel
+  caterpillar with a walk cycle was found in Pixel Frog, Kenney or a
+  clear OpenGameArt match in time). Cropped 64×32, in the 56–70 px
+  width range. Same walk pattern as the blue worm, visually tougher
+  because of the mid-body ring and contrasting colour.
+  caterpillar_idle.png      worm_ring_rest.png
+  caterpillar_walk_1.png    worm_ring_move_a.png
+  caterpillar_walk_2.png    worm_ring_move_b.png
+
+preview_chars.png   1280×720 mock: first frame of all three on a crop of
+                    background_tree.png with a wooden platform tile, plus
+                    animation strips. Characters in the scene are shown
+                    2× the exported file size so they are easier to judge.
