@@ -1,0 +1,46 @@
+Radish Bounce Back — changelog
+==============================
+
+Post-jam update, 5 December 2026: the tree house
+-------------------------------------------------
+- The tree house is now a real place you land on. At the top of each climb
+  a wide porch grows in front of the tree house. The baby radish lands on
+  it and gets a short "Home!" moment (jingle, sparkles, it stands still).
+- Then the porch creaks, wobbles and snaps. The radish and the broken porch
+  drop together, and the big fall starts with the rotating philosopher
+  quote, as before. No life is lost, the score is kept, the next climb is
+  a new pattern, and you are safe for a moment after landing at the bottom.
+- Worms and caterpillars cannot hurt you while you are on the porch.
+- The log end caps, the trunk joins and the tree house now take the wood
+  colour at every wood change (Fresh, Older, Mossy, Night). Before, only the
+  trunk and the branches did.
+- Fix: a life sprout picked up with 2 lives used to give "+1 life" and
+  "+30" at the same time. It now gives one or the other.
+- During the big fall the radish is shown below the quote banner instead of
+  behind it, and it tumbles as it falls.
+- How to play explains the porch landing.
+- Fix: the philosopher quote banner is no longer cut short or overlapped by
+  the Garden Soil banner after a fall; Garden Soil now shows once the quote
+  has finished.
+- Phone vibration on Android (and other browsers that allow it): a short buzz
+  when a worm or caterpillar hits you, a stronger pattern when the porch snaps,
+  another on game over, a light tap on a flower or tulip, and a triple pulse
+  on a life sprout. It still vibrates when the game is muted. iPhones do not
+  allow vibration from a web game, so nothing is felt there.
+- The music builds with the climb: a little faster and louder at each stage
+  (pitch +4% and volume +4 each time, capped at 1.2 and 70), and it switches
+  to the more energetic Green Hills track from Leafy Canopy upward. After a
+  big fall it calms again, so every loop builds up from the start.
+
+Earlier post-jam updates (5 December 2026)
+------------------------------------------
+- Forest and real tree: a trunk up the middle with log branches, a forest
+  backdrop with depth (parallax layers, sunbeams, falling leaves, fireflies).
+- The never-ending bounce-back loop, named stages with stoic lines, the
+  credited philosopher quotes, and difficulty steps every 500 points with a
+  wood change.
+- Title intro, music with mute, pause with how to play, touch buttons,
+  squash and stretch, camera shake, landing dust, medals, a wooden HUD with
+  a bounce-back counter, and a wooden game-over panel.
+- Hungry worms (warning line and nibble sound), caterpillars, life sprouts,
+  tulips, cracked branches that grow back, and moving branches.

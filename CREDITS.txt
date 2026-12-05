@@ -213,7 +213,7 @@ preview_chars.png   1280×720 mock: first frame of all three on a crop of
 
 
 =======================================================================
-Game credits (v6.1) — keep this in sync with the build
+Game credits — keep this in sync with the build
 =======================================================================
 
 Character
@@ -235,7 +235,10 @@ bounce.wav, fall.wav, restart.wav, CoinPickUp.wav
 
 nibble.ogg
   A short, higher-pitched slice of restart.wav (Juhani Junkala, CC0),
-  used when a worm or caterpillar nibbles the radish.
+  used when a worm or caterpillar nibbles the radish, and played at a
+  lower pitch for the tree-house porch snapping.
+
+The porch creak is bounce.wav played at a low pitch (Juhani Junkala, CC0).
 
 Music
 -----
@@ -253,11 +256,12 @@ Music
 
 Kenney Music Jingles (CC0) — Kenney Vleugels, www.kenney.nl
   jingles_STEEL07 (jingle_intro.ogg) — plays when the title screen appears
-  jingles_PIZZA07 (jingle_success.ogg) — plays on a new best score
+  jingles_PIZZA07 (jingle_success.ogg) — plays on a new best score and
+    when the baby radish lands on the tree-house porch ("Home!")
   https://kenney.nl/assets/music-jingles
 
 Kevin MacLeod's "Friday Morning" (music_calm.mp3, CC BY 4.0) was used in
-earlier versions and has been dropped from v6.1, replaced by the CC0
+earlier builds and has been dropped from the game, replaced by the CC0
 tracks above.
 
 Engine

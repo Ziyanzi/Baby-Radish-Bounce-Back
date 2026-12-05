@@ -2,22 +2,28 @@
 
 A game made for the Hack Club × AMD **Harvest** game jam, built in GDevelop.
 
-The hero is a baby radish who climbs a tree toward a tree house at the top. Just before it reaches home, it falls, then bounces back and climbs again — a never-ending cycle that gets a little harder each loop.
+The hero is a baby radish who climbs a tree, branch by branch, toward the tree house at the top. When it lands on the tree-house porch it is home for a moment, then the porch creaks and snaps, and the radish falls all the way down. It bounces back and climbs again on a new pattern of branches, a little harder each time. Bouncing back is the whole idea.
 
 ## Play
 
-The playable HTML5 build is `radish-bounce-back-web-v6.1.zip`. Unzip it and open `index.html` at the zip root through a local web server, or play it on [itch.io](https://zizi203.itch.io/radish-bounce-back).
-
-The GDevelop source is `radish-bounce-back-v6.1-source.zip` (open `game.json` in GDevelop).
-
-Earlier builds are kept as `radish-bounce-back-web-v5.zip` and `radish-bounce-back-web-v6.zip`. The v5 project source is in `backup/`.
+- `radish-bounce-back-web.zip` is the playable HTML5 build. Unzip it and open `index.html` (at the zip root) through a local web server, or play it on [itch.io](https://zizi203.itch.io/radish-bounce-back).
+- `radish-bounce-back-source.zip` is the GDevelop project. Unzip it and open `game.json` in GDevelop (desktop or web editor); the `assets` folder must stay next to it.
 
 ## Controls
 
-- A / D, or the on-screen buttons, to move. The radish bounces by itself.
+- A / D, or the on-screen buttons on a touch screen, to move. The radish bounces by itself.
 - P or Esc to pause (Resume, How to play, Menu).
-- M to mute.
+- M, or the leaf icon, to mute.
 - Click PLAY, or press Space or Enter, to start. On the game-over panel, RESTART or Space / Enter to try again, MENU to return to the title.
+
+## What's in the climb
+
+- Flowers help you bounce higher; a sprout restores a life (or gives +30 if you already have 3); tulips give +50.
+- Worms are hungry and will eat you. Caterpillars hurt even more.
+- Cracked branches crumble under you, then grow back. Moving branches slide side to side.
+- Stages with short stoic lines: Garden Soil, Old Trunk, Leafy Canopy, Night Branches, Tree House.
+- Every 500 points the climb gets a bit harder and the wood changes: Fresh, Older, Mossy, Night.
+- At the tree house: Home!, then the snap and a credited philosopher quote on the way down.
 
 ## Credits
 
@@ -29,3 +35,5 @@ See `CREDITS.txt` for the full list. In short:
 - Music: "Baby Steps: Home" by iamoneabe (CC0), "Flowerbed Fields" by Zane Little (CC0), "Green Hills" by Igor Gundarev (CC0), plus Kenney jingles (CC0)
 - Quotes on the big-fall banner: Albert Camus, Oliver Goldsmith, Friedrich Nietzsche, Seneca, Epictetus (see CREDITS.txt)
 - Engine: GDevelop
+
+The changes made after the jam are listed in `CHANGELOG.txt`.
