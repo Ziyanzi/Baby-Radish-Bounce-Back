@@ -1,8 +1,14 @@
 # Radish Bounce Back
 
-A game made for the Hack Club × AMD **Harvest** game jam, built in GDevelop.
+In this game, you are a baby radish who needs to get back home, so it has to climb as high as it can to get closer to its goal, which is its home. It can never give up. Never!
 
-The hero is a baby radish who climbs a tree, branch by branch, toward the tree house at the top. When it lands on the tree-house porch it is home for a moment, then the porch creaks and snaps, and the radish falls all the way down. It bounces back and climbs again on a new pattern of branches, a little harder each time. Bouncing back is the whole idea.
+Not everyone is your friend. Worms and caterpillars will try to bring you down, thorns wait where you least expect them, and even the branch you stand on can crack. So look out for yourself. Sunflowers lift you up, and if you're lucky, a rare tulip lifts you higher than anything.
+
+When you fall, it's not the end. You lose a life, land a little lower, and bounce back. The higher you go, the darker the wood, the louder the music and the harder the climb. And when you finally reach home… the branch snaps, and you climb again.
+
+Even though it might be stuck in an endless cycle of climbing, it's far better off than never trying. At the end of the day, it will always be higher than ever and better than never starting. There is no end to it.
+
+*"A journey of a thousand miles begins with a single step." — Lao Tzu*
 
 ## Play
 
