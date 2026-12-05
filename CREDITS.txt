@@ -91,6 +91,10 @@ enemy_crawler_1.png, enemy_crawler_2.png: Pixel Platformer Tiles/Characters/tile
 
 Added / updated files
 ---------------------
+thorns.png          Pixel Platformer Tiles/tile_0068.png (spikes), the spike
+                    rows cropped, repeated 4 times side by side and scaled 2x
+                    nearest (72 x 18). Kenney, CC0. The game tints it green
+                    at runtime so it reads as a thorny bramble.
 background_tree.png   1280 x 720 px vertically tileable treehouse background,
                     arranged from existing Kenney tiles only (2x nearest for
                     18 px tiles; background sky/cloud tiles kept at native

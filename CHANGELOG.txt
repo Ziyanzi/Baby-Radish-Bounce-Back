@@ -1,6 +1,31 @@
 Radish Bounce Back — changelog
 ==============================
 
+Post-jam update, 5 December 2026: wider, longer and harder
+-----------------------------------------------------------
+- The branches now spread across the whole screen: trunk branches of
+  different lengths, floating logs and branches from the side trees, far
+  left to far right. Each one is still within one bounce of the last.
+- Wide phone screens (landscape) are filled edge to edge instead of
+  showing black bars; the HUD, buttons and leaves stick to the edges.
+- A climb to the tree house is now about 5000 points instead of about 800.
+  Stages are spread over it, with a new one, The Last Stretch.
+- Levels every 500 points: the wood colour, the music (faster and louder,
+  switching to Green Hills from 2000) and the difficulty all change
+  together, with a banner and a little sting. Each new level gives back one
+  lost life. After the big fall everything starts calm again.
+- Many more worms and caterpillars, and cracked branches much more often,
+  rising with each level.
+- Thorns: thorny spike patches on some branches from 500, more often higher
+  up. Each costs a life (with the nibble sound, a buzz and the "Fall seven
+  times, rise eight" line). They only cover one end, so the rest is safe.
+- Bites and thorns only count when you come down on them or stand on them,
+  not while you rise up through a branch from below.
+- New medal levels: bronze 1000, silver 2500, gold 5000.
+- Fix: BACK on the How to play page no longer sends you to the menu.
+- Fix: the garden tune now really stops when the canopy tune starts.
+- How to play mentions thorns and the levels.
+
 Post-jam update, 5 December 2026: the tree house
 -------------------------------------------------
 - The tree house is now a real place you land on. At the top of each climb
