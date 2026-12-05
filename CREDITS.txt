@@ -210,3 +210,80 @@ preview_chars.png   1280×720 mock: first frame of all three on a crop of
                     background_tree.png with a wooden platform tile, plus
                     animation strips. Characters in the scene are shown
                     2× the exported file size so they are easier to judge.
+
+
+=======================================================================
+Game credits (v6.1) — keep this in sync with the build
+=======================================================================
+
+Character
+---------
+Baby radish: Pixel Frog, "Pixel Adventure 2" (CC0)
+
+Tiles, forest, trunk, tree house, branches, worms, caterpillars, plants
+------------------------------------------------------------------------
+Kenney Vleugels (www.kenney.nl), Creative Commons Zero, CC0
+  - Pixel Platformer
+  - Pixel Platformer Farm Expansion
+See the file list above for how each image was arranged or scaled
+(nearest-neighbour only; no new pixels, no recolouring).
+
+Sound effects
+-------------
+bounce.wav, fall.wav, restart.wav, CoinPickUp.wav
+  Juhani Junkala, CC0
+
+nibble.ogg
+  A short, higher-pitched slice of restart.wav (Juhani Junkala, CC0),
+  used when a worm or caterpillar nibbles the radish.
+
+Music
+-----
+"Baby Steps: Home" (baby_steps_home.ogg) — iamoneabe (Aron Elal), CC0 1.0
+  Title / start screen bed.
+  https://opengameart.org/content/baby-steps-home
+
+"Flowerbed Fields" (flowerbed_fields.ogg) — Zane Little, CC0 1.0
+  Lower-trunk climb theme.
+  https://opengameart.org/content/flowerbed-fields-loop
+
+"Green Hills" (green_hills.ogg) — Igor Gundarev, CC0 1.0
+  Leafy canopy and higher climb theme.
+  https://opengameart.org/content/green-hills
+
+Kenney Music Jingles (CC0) — Kenney Vleugels, www.kenney.nl
+  jingles_STEEL07 (jingle_intro.ogg) — plays when the title screen appears
+  jingles_PIZZA07 (jingle_success.ogg) — plays on a new best score
+  https://kenney.nl/assets/music-jingles
+
+Kevin MacLeod's "Friday Morning" (music_calm.mp3, CC BY 4.0) was used in
+earlier versions and has been dropped from v6.1, replaced by the CC0
+tracks above.
+
+Engine
+------
+GDevelop (https://gdevelop.io)
+
+Quotes
+------
+These lines appear on the wooden banner at the big fall (one per loop,
+then the list starts again). Each author is credited on screen under
+the quote.
+
+  "One must imagine Sisyphus happy."
+    — Albert Camus
+    (In the Greek myth, Sisyphus rolls his boulder up the hill forever,
+    yet still finds meaning in the climb.)
+
+  "Our greatest glory is not in never falling, but in rising every
+  time we fall."
+    — Oliver Goldsmith
+
+  "What does not kill me makes me stronger."
+    — Friedrich Nietzsche
+
+  "Fire tests gold, suffering brave men."
+    — Seneca
+
+  "Men are disturbed not by things, but by the opinions about things."
+    — Epictetus
